@@ -1,0 +1,17 @@
+name: Task
+description: Work that is neither a bug nor a feature, such as a refactoring, an update or documentation.
+labels: ["type: task", "needs: triage"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be different when the task is done?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] …

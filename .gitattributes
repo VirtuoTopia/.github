@@ -1,0 +1,15 @@
+# Text files are stored and checked out with LF on every platform; only the Windows scripts below keep CRLF.
+* text=auto eol=lf
+
+# Unix scripts must keep LF on every checkout, also on Windows, or Bash and the JVM launcher fail.
+*.sh             text eol=lf
+*.bash           text eol=lf
+gradlew          text eol=lf
+
+# Windows scripts keep CRLF; cmd.exe misreads labels and line continuations with LF.
+*.bat            text eol=crlf
+*.cmd            text eol=crlf
+*.ps1            text eol=crlf
+
+# Binary files, never converted.
+*.jar            binary
